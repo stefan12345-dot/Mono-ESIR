@@ -1,0 +1,679 @@
+
+/* OSNOVNA PODEŠAVANJA */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+body {
+    background-color: #f4f6f9;
+    color: #1c2430;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* HEADER */
+
+header {
+    min-height: 76px;
+    background: #003964;
+    display: flex;
+    align-items: center;
+    padding: 0 35px;
+    position: relative;
+    z-index: 100;
+}
+
+.menu-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    margin-right: 22px;
+}
+
+.menu-btn img {
+    width: 25px;
+    height: 25px;
+}
+
+.logo img {
+    width: 175px;
+    display: block;
+}
+
+.search {
+    margin-left: auto;
+    position: relative;
+}
+
+.search-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+}
+
+.search-btn img {
+    width: 23px;
+    height: 23px;
+}
+
+.search-box {
+    display: none;
+    position: absolute;
+    top: 42px;
+    right: 0;
+    width: 300px;
+    padding: 12px;
+    background: #ffffff;
+    border: 1px solid #dce4ed;
+    border-radius: 6px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.12);
+}
+
+.search-box input {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #d5dde6;
+    border-radius: 4px;
+    outline: none;
+}
+
+.search-box input:focus {
+    border-color: #1672c4;
+}
+
+.search-results {
+    margin-top: 8px;
+}
+
+.overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.4);
+    z-index: 200;
+}
+
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: -300px;
+    width: 280px;
+    height: 100%;
+    background: #082B5C;
+    padding: 30px 25px;
+    z-index: 300;
+    transition: left 0.3s ease;
+}
+
+.close-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    display: block;
+    margin-left: auto;
+}
+
+.close-btn img {
+    width: 23px;
+    height: 23px;
+}
+
+.sidebar nav {
+    display: flex;
+    flex-direction: column;
+    margin-top: 45px;
+    gap: 22px;
+}
+
+.sidebar nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.sidebar nav a:hover {
+    color: #9bcaff;
+}
+
+.logo2 {
+    position: absolute;
+    bottom: 30px;
+    left: 25px;
+}
+
+.logo2 img {
+    width: 160px;
+}
+
+
+/* GLAVNI SADRŽAJ */
+
+.main {
+    flex: 1;
+    width: 100%;
+    max-width: 1250px;
+    margin: 0 auto;
+    padding: 55px 32px 70px;
+}
+
+.main-layout {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 45px;
+    width: 100%;
+}
+
+.main-text {
+    flex: 1;
+    min-width: 0;
+}
+
+.main h1 {
+    color: #153653;
+    font-size: 38px;
+    font-weight: 700;
+    line-height: 1.25;
+    margin-bottom: 18px;
+    letter-spacing: -0.8px;
+}
+
+.main h2 {
+    color: #153653;
+    font-size: 27px;
+    font-weight: 600;
+    margin-bottom: 16px;
+}
+
+.main h3 {
+    color: #153653;
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.main p {
+    max-width: 780px;
+    color: #586879;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 22px;
+}
+
+.main a {
+    color: #1268a8;
+    font-size: 16px;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.main a:hover {
+    color: #003964;
+    text-decoration: underline;
+}
+
+.cta-button {
+    display: inline-block;
+    padding: 12px 22px;
+    background: #0866a8;
+    color: #ffffff !important;
+    border: 1px solid #0866a8;
+    border-radius: 5px;
+    font-size: 15px;
+    font-weight: 500;
+    text-decoration: none !important;
+    transition: background 0.2s ease;
+}
+
+.cta-button:hover {
+    background: #004d83;
+    border-color: #004d83;
+}
+
+
+/* SLIKA DESNO */
+
+.main-image {
+    flex: 0 1 48%;
+    max-width: 520px;
+    padding: 12px;
+    background: #ffffff;
+    border: 1px solid #dce4ed;
+    border-radius: 10px;
+    box-shadow: 0 5px 18px rgba(20, 48, 75, 0.08);
+}
+
+.main-image img {
+    display: block;
+    width: 100%;
+    height: 340px;
+    object-fit: contain;
+    border-radius: 5px;
+}
+
+
+/* KARTICE */
+
+.content-card {
+    background: #ffffff;
+    border: 1px solid #e1e7ee;
+    border-radius: 7px;
+    padding: 25px;
+    margin-bottom: 22px;
+    box-shadow: 0 2px 8px rgba(20, 48, 75, 0.04);
+}
+
+.content-card h2 {
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.content-card p {
+    margin-bottom: 0;
+}
+
+.main hr {
+    border: none;
+    border-top: 1px solid #dfe5ec;
+    margin: 30px 0;
+}
+
+.main ul {
+    padding-left: 22px;
+    color: #586879;
+    line-height: 2;
+    font-size: 15px;
+}
+
+
+/* FOOTER */
+
+footer {
+    margin-top: auto;
+    background: #003964;
+    color: #ffffff;
+}
+
+.footer-content {
+    max-width: 1250px;
+    margin: 0 auto;
+    padding: 45px 32px;
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.footer-brand {
+    max-width: 270px;
+}
+
+.footer-brand img {
+    width: 175px;
+    margin-bottom: 15px;
+}
+
+.footer-brand p,
+.newsletter p {
+    color: #d1dfeb;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.footer-links h3,
+.newsletter h3 {
+    color: #ffffff;
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+
+.footer-links a {
+    color: #d1dfeb;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.footer-links a:hover {
+    color: #ffffff;
+}
+
+.newsletter {
+    max-width: 340px;
+}
+
+.newsletter form {
+    display: flex;
+    margin-top: 18px;
+}
+
+.newsletter input {
+    flex: 1;
+    min-width: 0;
+    padding: 12px;
+    border: none;
+    border-radius: 4px 0 0 4px;
+    outline: none;
+}
+
+.newsletter button {
+    width: 45px;
+    background: #1672c4;
+    border: none;
+    border-radius: 0 4px 4px 0;
+    cursor: pointer;
+}
+
+.newsletter button img {
+    width: 19px;
+    height: 19px;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+    text-align: center;
+    padding: 18px;
+}
+
+.footer-bottom p {
+    color: #d1dfeb;
+    font-size: 13px;
+}
+
+
+/* TELEFONI */
+
+@media (max-width: 768px) {
+
+    header {
+        padding: 0 18px;
+    }
+
+    .logo img {
+        width: 145px;
+    }
+
+    .main {
+        padding: 40px 20px;
+    }
+
+    .main-layout {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 30px;
+    }
+
+    .main h1 {
+        font-size: 30px;
+    }
+
+    .main-image {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .main-image img {
+        height: auto;
+        max-height: 350px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        gap: 35px;
+        padding: 35px 22px;
+    }
+
+    .footer-brand,
+    .newsletter {
+        max-width: 100%;
+    }
+
+}
+
+@media (max-width: 400px) {
+
+    .search-box {
+        width: 260px;
+    }
+
+    .main h1 {
+        font-size: 27px;
+    }
+
+}
+
+textarea {
+    width: 100%;
+    min-height: 120px;
+    padding: 15px;
+    font-size: 15px;
+    line-height: 1.6;
+    color: #586879;
+    background: #ffffff;
+    border: 3px solid #003964;
+    border-radius: 6px;
+    resize: none;
+    outline: none;
+}
+
+.sidebar.active {
+    left: 0;
+}
+
+.overlay.active {
+    display: block;
+}
+
+.search-box.active {
+    display: block;
+}
+
+
+/* GLAVNI SADRŽAJ */
+
+.main {
+    flex: 1;
+    width: 100%;
+    max-width: 1250px;
+    margin: 0 auto;
+    padding: 55px 32px 70px;
+}
+
+.main-layout {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 45px;
+    width: 100%;
+}
+
+.main-text {
+    flex: 1;
+    min-width: 0;
+}
+
+.main h1 {
+    color: #153653;
+    font-size: 38px;
+    font-weight: 700;
+    line-height: 1.25;
+    margin-bottom: 18px;
+    letter-spacing: -0.8px;
+}
+
+.main p {
+    max-width: 780px;
+    color: #586879;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 22px;
+}
+
+/* DUGME */
+
+.cta-button {
+    display: inline-block;
+    padding: 12px 22px;
+    background: #0866a8;
+    color: #ffffff !important;
+    border: 1px solid #0866a8;
+    border-radius: 5px;
+    font-size: 15px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: background 0.2s ease;
+}
+
+.cta-button:hover {
+    background: #004d83;
+    border-color: #004d83;
+}
+
+/* SLIKA */
+
+.main-image {
+    flex: 0 1 48%;
+    max-width: 520px;
+    padding: 12px;
+    background: #ffffff;
+    border: 1px solid #dce4ed;
+    border-radius: 10px;
+    box-shadow: 0 5px 18px rgba(20, 48, 75, 0.08);
+}
+
+.main-image img {
+    display: block;
+    width: 100%;
+    height: 340px;
+    object-fit: contain;
+    border-radius: 5px;
+}
+
+/* RASKLOPIVE SEKCIJE */
+
+.accordion {
+    width: 100%;
+    max-width: 100%;
+    margin-top: 55px;
+}
+
+.accordion details {
+    background: #ffffff;
+    border: 1px solid #dce4ed;
+    border-radius: 7px;
+    margin-bottom: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(20, 48, 75, 0.04);
+}
+
+.accordion summary {
+    padding: 19px 22px;
+    color: #153653;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    list-style: none;
+    position: relative;
+    transition: background 0.2s ease;
+}
+
+.accordion summary:hover {
+    background: #f7faff;
+}
+
+.accordion summary::-webkit-details-marker {
+    display: none;
+}
+
+.accordion summary::after {
+    content: "+";
+    position: absolute;
+    right: 22px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 23px;
+    font-weight: 400;
+    color: #1672c4;
+}
+
+.accordion details[open] summary::after {
+    content: "−";
+}
+
+.accordion details p {
+    max-width: 100%;
+    padding: 0 22px;
+    margin-bottom: 16px;
+    color: #586879;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+.accordion details p:last-child {
+    padding-bottom: 5px;
+}
+
+/* TELEFONI */
+
+@media (max-width: 768px) {
+
+    .main {
+        padding: 40px 20px;
+    }
+
+    .main-layout {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 30px;
+    }
+
+    .main h1 {
+        font-size: 30px;
+    }
+
+    .main-image {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .main-image img {
+        height: auto;
+        max-height: 350px;
+    }
+
+    .accordion {
+        margin-top: 40px;
+    }
+
+    .accordion summary {
+        padding: 17px 18px;
+        padding-right: 45px;
+    }
+
+    .accordion details p {
+        padding-left: 18px;
+        padding-right: 18px;
+    }
+}
+
+@media (max-width: 400px) {
+
+    .main h1 {
+        font-size: 27px;
+    }
+
+}

@@ -1,0 +1,28 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 120">
+
+  <!-- Simbol M -->
+  <path d="M15 90V20H35L65 47L95 20H115V90H90V53L65 76L40 53V90Z"
+        fill="#FFFFFF"/>
+
+  <!-- Plavi detalj -->
+  <path d="M10 105C40 78 78 48 125 35C85 62 48 91 10 105Z"
+        fill="#1684F8"/>
+
+  <!-- Razdelna linija -->
+  <rect x="140" y="15" width="3" height="90" fill="#FFFFFF" opacity="0.8"/>
+
+  <!-- Naziv -->
+  <text x="165" y="58"
+        font-family="Arial, sans-serif"
+        font-size="43"
+        font-weight="700"
+        fill="#FFFFFF">MONO</text>
+
+  <text x="165" y="101"
+        font-family="Arial, sans-serif"
+        font-size="43"
+        font-weight="700"
+        fill="#1684F8">ESIR</text>
+
+</svg>
